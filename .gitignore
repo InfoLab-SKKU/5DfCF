@@ -1,0 +1,34 @@
+# Local editor and macOS metadata
+/.idea/
+.DS_Store
+
+# Superseded figure exports
+/readme_files/fig_[1235].png
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local runs and private inputs
+.venv/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.csv
+*.csv.gz
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+/data/csv_data/*
+!/data/csv_data/README.md
+/csv_file.ipynb
+split.json
+*.jsonl
+.ruff_cache/

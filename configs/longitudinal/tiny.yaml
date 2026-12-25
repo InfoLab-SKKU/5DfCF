@@ -1,0 +1,15 @@
+# Each scan supplies 20 subsequences of 2 BOLD frames (40 frames total).
+size: 96
+positions: 5
+frames: 2
+subsequences: 20
+width: 64
+pairs: [1, 1, 8, 6]
+heads: [2, 4, 8, 16]
+groups: [7, 7, 7, 7]
+intervals: [8, 4, 2, 1]
+kernels: [4, 8, 16, 32]
+period_window: [5, 2, 2, 2, 2]
+skip: false
+mlp_ratio: 4
+checkpoint_blocks: true

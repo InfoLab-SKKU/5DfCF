@@ -1,0 +1,15 @@
+# Frames per subsequence and PCB window are reference settings.
+size: 8
+positions: 5
+frames: 2
+subsequences: 20
+width: 8
+pairs: [1, 1]
+heads: [1, 2]
+groups: [2, 2]
+intervals: [2, 1]
+kernels: [4, 8]
+period_window: [5, 2, 2, 2, 2]
+skip: false
+mlp_ratio: 4
+checkpoint_blocks: false
